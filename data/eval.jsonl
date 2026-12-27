@@ -1,0 +1,16 @@
+{"question": "Containers keep restarting with exit code 137", "doc": "memory-leak", "section": "Symptoms"}
+{"question": "How do I find which app is holding database connections?", "doc": "db-connections", "section": "Diagnosis"}
+{"question": "No space left on device, what is usually to blame?", "doc": "disk-full", "section": "Diagnosis"}
+{"question": "500 errors started right after we shipped, what first?", "doc": "bad-deploy", "section": "Remediation"}
+{"question": "Our website certificate ran out, how do we fix it?", "doc": "tls-expiry", "section": "Remediation"}
+{"question": "One Kafka partition is far behind the others", "doc": "kafka-lag", "section": "Diagnosis"}
+{"question": "Pipeline jobs never start and pile up", "doc": "jenkins-stuck", "section": "Symptoms"}
+{"question": "The processor is pegged since the last release, should I roll back?", "doc": "high-cpu", "section": "Remediation"}
+{"question": "RAM usage only ever goes up", "doc": "memory-leak", "section": "Symptoms"}
+{"question": "The hard drive filled up, how do I free it?", "doc": "disk-full", "section": "Remediation"}
+{"question": "Messages are being handled hours late", "doc": "kafka-lag", "section": "Symptoms"}
+{"question": "How can we stop certificate expiry from surprising us again?", "doc": "tls-expiry", "section": "Remediation"}
+{"question": "Too many clients error from Postgres", "doc": "db-connections", "section": "Symptoms"}
+{"question": "CI is frozen because a job hangs, what do I do?", "doc": "jenkins-stuck", "section": "Remediation"}
+{"question": "Autoscaler keeps adding instances and responses are slow", "doc": "high-cpu", "section": "Symptoms"}
+{"question": "What should I compare to debug a failed release?", "doc": "bad-deploy", "section": "Diagnosis"}
